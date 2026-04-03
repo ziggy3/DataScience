@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blank Frontend</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        background: #0b5fff;
+        color: #fff;
+        font-family: sans-serif;
+      }
+
+      body {
+        display: grid;
+        place-items: center;
+      }
+
+      .app {
+        display: grid;
+        gap: 16px;
+        justify-items: center;
+      }
+
+      #count {
+        margin: 0;
+        font-size: 32px;
+      }
+
+      button {
+        padding: 12px 20px;
+        border: 0;
+        border-radius: 999px;
+        background: #fff;
+        color: #0b5fff;
+        font: inherit;
+        font-weight: 700;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="app">
+      <p id="count">Count: 0</p>
+      <button id="increment" type="button">Increment</button>
+    </main>
+    <script>
+      const countLabel = document.getElementById("count");
+      const incrementButton = document.getElementById("increment");
+      let count = 0;
+
+      incrementButton.addEventListener("click", () => {
+        count += 1;
+        countLabel.textContent = `Count: ${count}`;
+      });
+    </script>
+  </body>
+</html>
